@@ -1,6 +1,6 @@
 package com.smartfarm.model;
 
-public class soilMonitoring {
+public class SoilMonitoring {
     private int id;
     private String soilType;
     private double moistureLevel;

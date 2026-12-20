@@ -7,7 +7,7 @@ public class SoilMonitoring {
     private double pHLevel;
     private String location;
 
-    public soilMonitoring(int id, String soilType, double moistureLevel, double pHLevel, String location) {
+    public SoilMonitoring(int id, String soilType, double moistureLevel, double pHLevel, String location) {
         this.id = id;
         this.soilType = soilType;
         this.moistureLevel = moistureLevel;

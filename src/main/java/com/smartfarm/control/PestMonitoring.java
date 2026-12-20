@@ -1,3 +1,5 @@
+package com.smartfarm.control;
+
 public class PestMonitoring {
     public String classify(String detected){
         switch(detected.toLowerCase()){
